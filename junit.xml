@@ -1,0 +1,1 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites><testsuite name="pytest" errors="0" failures="0" skipped="0" tests="1" time="41.360" timestamp="2026-12-15T14:09:49.493114+07:00" hostname="ubuntu"><testcase classname="tests.test_longchau_e2e" name="test_TC_E2E_01_longchau_single_flow" time="41.279" /></testsuite></testsuites>
